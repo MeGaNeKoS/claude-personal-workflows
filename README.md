@@ -9,7 +9,7 @@ Environment-specific skills, such as Docker context rules, stay local and are no
 ```text
 .claude-plugin/marketplace.json          Claude Code discovery and skill selection
 plugins/meganeko-ai-workflows/
-  skills/                                all five skills
+  skills/                                all six skills
 ```
 
 ### Skills
@@ -18,6 +18,7 @@ plugins/meganeko-ai-workflows/
 | --- | --- |
 | `coding-practices` | Implementation architecture, ownership, dependency seams, testing strategy. Routes to area, language, framework, and protocol references. |
 | `api` | RFC 9457 `application/problem+json` error responses for HTTP APIs: error codes, the boundary formatter, and the OpenAPI error schema. |
+| `behavior-cases` | A list of everything a program must do, as data: case format, word list, gaps, the map from cases to tests, and a check program. |
 | `git-command` | Staging, commits, conventional subjects, history edits, safety. |
 | `frontend-delivery` | Frontend research, planning, implementation, and runtime verification under an evidence contract. |
 | `agent-workflow` | Goal mode, delegation, and context hygiene, written for Claude Code primitives. |
